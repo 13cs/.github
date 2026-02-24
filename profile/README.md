@@ -104,8 +104,6 @@ Consistency is not.
 <div align="center">
 
 13cs  
-Learning in public.  
-Building properly.  
-One system at a time.
+
 
 </div>
