@@ -1,109 +1,115 @@
-<div align="center">
+<p align="center">
+<br/>
+<h3 align="center">13cs</h3>
+<p align="center">
+13cs is a public documentation of my computer science journey.<br>
+Started at 13. Built in public. No shortcuts.
+</p>
+<p align="center">
+<img alt="Static Badge" src="https://img.shields.io/badge/Status-Active_Development-6d7592?logo=github&labelColor=45455e">
+</p>
 
 # 13cs
 
-### Documenting the journey to real computer science mastery.
+## Project status
 
-<br>
+- **Phase:** Foundations
+- **Focus:** Systems-first computer science
+- **Platform:** Windows (primary)
+- **Status:** Ongoing, long-term
 
-> Started at 13.  
-> Built in public.  
-> No shortcuts.
-
-<br>
-
-**Made by luvaary**
-
-</div>
+> [!NOTE]\
+> This organization is a live progression. Early code is intentionally preserved to show growth over time.
 
 ---
 
-## About
+## Purpose
 
-**13cs** is a chronological record of learning computer science properly.
+13cs exists to document:
 
-Not curated.  
-Not filtered.  
-Not polished for appearance.
+- What I am learning
+- What I am building
+- What I misunderstood
+- What I rebuilt
+- What I finally mastered
 
-This organization exists to show the full progression:
+This is not a polished portfolio.
 
-- First attempts  
-- Broken builds  
-- Refactors  
-- Rewrites  
-- Moments of clarity  
-
-Every phase stays visible.
+It is a chronological record of skill development.
 
 ---
 
-## What This Org Represents
-
-A transition from:
-
-Writing code  
-→ Understanding systems  
-
-Following tutorials  
-→ Building from first principles  
-
-Surface knowledge  
-→ Depth  
-
----
-
-## Focus Areas
+## Current Focus Areas
 
 ### Foundations
-- C / C++
-- Memory management
-- Data structures implemented manually
-- Algorithmic thinking
-- Complexity analysis
+
+- C and C++
+- Manual memory management
+- Data structures implemented from scratch
+- Algorithmic complexity
+- Debugging deeply instead of guessing
 
 ### Systems
-- Windows toolchains
-- MSVC & CMake
-- Debugging deeply
-- Low-level behavior
+
+- Windows toolchains (MSVC, CMake)
+- Build reproducibility
+- Understanding compiler behavior
+- Threading and low-level mechanics
 
 ### Engineering Discipline
+
 - Clean repository structure
-- Reproducible builds
-- Consistent formatting
-- Clear documentation
-- Version control as a skill
+- Deterministic builds
+- Clear commit history
+- No copy–paste engineering
+- No deleting early mistakes
 
 ---
 
 ## Structure
 
-Repositories are organized by growth stage.
+Repositories are organized by learning stage:
 
-Nothing is deleted for being bad.  
-Older code remains to show progress.
+- `foundations/` — Core data structures and fundamentals
+- `algorithms/` — Implementations and analysis
+- `systems/` — Low-level experiments
+- `experiments/` — Exploratory builds and prototypes
 
-Improvement is visible commit by commit.
+Older repositories remain visible to show progression.
+
+---
+
+## Intended Audience
+
+- Future me
+- Developers interested in learning publicly
+- Anyone curious how mastery is built from zero
 
 ---
 
 ## Philosophy
 
-If I cannot build it myself,  
-I do not claim to understand it.
+If I cannot implement it,
+I do not understand it.
 
-If I cannot explain it clearly,  
+If I cannot explain it clearly,
 I have not mastered it.
-
-Age is irrelevant.  
-Consistency is not.
 
 ---
 
-<div align="center">
+## Long-Term Goal
 
-13cs  
+True computer science mastery.
 
+Not just using libraries —
+understanding what exists underneath them.
 
-</div>
+---
+
+## Founder
+
+Made by **luvaary**
+
+---
+
+**© 13cs — Documenting the climb**
